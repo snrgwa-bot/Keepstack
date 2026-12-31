@@ -1,8 +1,8 @@
 /* Keepstack — marketing site
-   Brand purple matches the app's AccentColor (#5856E6 / #7673F5 dark). */
+   Brand purple matches the app's AccentColor (#514fd4 / #7673F5 dark). */
 
 :root {
-  --brand:        #5856E6;
+  --brand:        #514fd4;
   --brand-2:      #7673F5;
   --brand-deep:   #4038B8;
   --bg:           #F4F2EE;   /* the app's warm bone ground */
